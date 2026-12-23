@@ -1,8 +1,6 @@
 # tiber-estuary
 Data and analysis scripts supporting the paper Kaiser, J., Verri, G., Santos da Costa, V., Bonamano, S., Viola, F., Piermattei, V. (2026). Tidal dynamics and their role in stratification and saltwater intrusion in the Tiber estuary. [DOI to be added after publication]
 
-Contact: Júlia Kaiser, CMCC Foundation – Euro-Mediterranean Center on Climate Change (julia.kaiser@cmcc.it)
-
 About the study
 The paper uses a 3D unstructured-grid river–sea model of the bifurcated, microtidal Tiber estuary (Traiano Canal/Fiumicino and Fiumara Grande/Fiumara branches, Tyrrhenian Sea, Italy) to investigate tidal propagation, saltwater intrusion (SWI) and water-column stratification. The model is SHYFEM-MPI Z* (Shallow water HYdrodynamic Finite Element Model with MPI parallelization and Z* vertical coordinates). The simulation covers January 2020 to December 2022 and is evaluated against water-level observations and temperature–salinity (T–S) profiles.
 

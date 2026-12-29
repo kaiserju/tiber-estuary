@@ -23,17 +23,14 @@ LEALE (Lightweight Estuarine sAline Length Estimator) - https://github.com/CMCC-
 Repository structure
 .
 ├── README.md
-├── environment.yml         # software environment used for the scripts
-├── data/
+├── model/
 │   ├── README.md           # detailed description of every file (variables, units, time zone)
-│   ├── model/
-│   │   ├── water_level/    # hourly modeled water level at Fiumara, Capo due Rami,
-│   │   │                   # Mezzocammino and at the virtual stations
-│   │   ├── ts_profiles/    # modeled temperature and salinity profiles at the points of interest
-│   │   └── swi_length/     # SWI length time series for the Fiumicino and Fiumara branches
-│   └── geometry/
-│       └── thalweg_*       # thalweg coordinates of both branches
-├── scripts/                # scripts used per figure/table
+│   ├── water_level/    # hourly modeled water level at Fiumara, Capo due Rami,
+│                       # Mezzocammino and at the virtual stations
+│   ├── ts_profiles/    # modeled temperature and salinity profiles at the points of interest
+│   ├── swi_length/     # SWI length time series for the Fiumicino and Fiumara branches
+│   └── thalweg/        # thalweg coordinates of both branches 
+├── scripts/            # scripts used per figure/table
 
 **Data description**
 Detailed descriptions of the files, including variable names, units, time zone, station coordinates and the period covered, are in data/README.md.
